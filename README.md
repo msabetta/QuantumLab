@@ -270,18 +270,20 @@ API_PORT=8000
 ```
 
 ### Python Dependencies
-
+```bash
 - qiskit >= 1.0.0
 - numpy >= 1.24.0
 - scipy >= 1.10.0
 - fastapi >= 3.0.0
 - pydantic >= 2.0.0
+```
 
 ### Frontend Dependencies
-
+```bash
 - react >= 18.2.0
 - react-dom >= 18.2.0
 - three >= r157
+```
 
 ## 📈 Performance
 
